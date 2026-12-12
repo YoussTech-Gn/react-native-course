@@ -373,3 +373,7 @@ insert into properties (
   false
 );
 ```
+
+## Local environment
+
+Copy `.env.example` to `.env` and fill in your own project configuration before starting the app. Keep `.env` local. Variables prefixed with `EXPO_PUBLIC_` are included in client builds; never put secret or service-role keys in them. Supabase projects must enforce row-level security.
